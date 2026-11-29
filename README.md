@@ -1,5 +1,5 @@
 <h1 style="width: 100%; text-align: center; font-size: 56px; line-height: 30%; color: white; text-shadow: 0 0 25px rgba(253,253,253,0.32)">/p0wered</h1>
-<p style="width: 100%; text-align: center; line-height: 180%; font-size: 24px">Full-stack Web/Mobile Developer</p>
+<p style="width: 100%; text-align: center; line-height: 180%; font-size: 24px">Full-Stack Web/Mobile Developer</p>
 
 ### Languages
 
