@@ -3,32 +3,32 @@
 
 ### Languages
 
-[![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
-[![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)](#)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](#)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#)
+[![HTML](https://img.shields.io/badge/HTML-191919.svg?logo=html5&logoColor=23E34F26)](#)
+[![CSS](https://img.shields.io/badge/CSS-191919?logo=css&logoColor=639)](#)
+[![JavaScript](https://img.shields.io/badge/JavaScript-191919?logo=javascript&logoColor=F7DF1E)](#)
+[![TypeScript](https://img.shields.io/badge/TypeScript-191919?logo=typescript&logoColor=3178C6)](#)
 
 ### Frameworks
 
-[![React](https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB)](#)
-[![React Native](https://img.shields.io/badge/React_Native-%2320232a.svg?logo=react&logoColor=%2361DAFB)](#)
-[![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=fff)](#)
-[![Node.js](https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white)](#)
-[![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white)](#)
-[![Fastify](https://img.shields.io/badge/-Fastify-000000?style=flat&logo=fastify&logoColor=white)](#)
-[![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?logo=tailwind-css&logoColor=white)](#)
-[![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=fff)](#)
+[![React](https://img.shields.io/badge/React-191919.svg?logo=react&logoColor=77C4DB)](#)
+[![React Native](https://img.shields.io/badge/React_Native-191919.svg?logo=react&logoColor=77C4DB)](#)
+[![Vue.js](https://img.shields.io/badge/Vue.js-191919?logo=vuedotjs&logoColor=41B883)](#)
+[![Node.js](https://img.shields.io/badge/Node.js-191919?logo=node.js&logoColor=68A063)](#)
+[![Next.js](https://img.shields.io/badge/Next.js-191919?logo=next.js&logoColor=white)](#)
+[![Fastify](https://img.shields.io/badge/-Fastify-191919?style=flat&logo=fastify&logoColor=white)](#)
+[![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS-191919.svg?logo=tailwind-css&logoColor=06B6D4)](#)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-191919?logo=bootstrap&logoColor=a165e0)](#)
 
 ### Databases
 
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)](#)
-[![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?logo=sqlite&logoColor=white)](#)
-[![Postgres](https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white)](#)
+[![MySQL](https://img.shields.io/badge/MySQL-191919?logo=mysql&logoColor=4479A1)](#)
+[![SQLite](https://img.shields.io/badge/SQLite-191919.svg?logo=sqlite&logoColor=95D7F4)](#)
+[![Postgres](https://img.shields.io/badge/Postgres-191919.svg?logo=postgresql&logoColor=336791)](#)
 
 ### Other
-[![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)](#)
-[![Three.js](https://img.shields.io/badge/Three.js-000?logo=threedotjs&logoColor=fff)](#)
-[![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white)](#)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](#)
-[![Framer](https://img.shields.io/badge/Framer-05F?logo=framer&logoColor=fff)](#)
-[![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff)](#)
+[![Figma](https://img.shields.io/badge/Figma-191919?logo=figma&logoColor=F24E1E)](#)
+[![Three.js](https://img.shields.io/badge/Three.js-191919?logo=threedotjs&logoColor=fff)](#)
+[![WebGL](https://img.shields.io/badge/WebGL-191919?logo=webgl&logoColor=990000)](#)
+[![Docker](https://img.shields.io/badge/Docker-191919?logo=docker&logoColor=2496ED)](#)
+[![Framer](https://img.shields.io/badge/Framer-191919?logo=framer&logoColor=05F)](#)
+[![Vite](https://img.shields.io/badge/Vite-191919?logo=vite&logoColor=646CFF)](#)
