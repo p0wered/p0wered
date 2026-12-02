@@ -34,4 +34,5 @@ Full-Stack Web/Mobile Developer
 [![Framer](https://img.shields.io/badge/Framer-191919?logo=framer&logoColor=05F)](#)
 [![Vite](https://img.shields.io/badge/Vite-191919?logo=vite&logoColor=646CFF)](#)
 
-![Статистика языков p0wered](profile/top-langs.svg)
+### Top Languages
+![Top Languages p0wered](profile/top-langs.svg)
