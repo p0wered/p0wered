@@ -1,0 +1,39 @@
+name: Update language card
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/languages.yml]
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: language-card
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: username=p0wered&layout=compact&langs_count=6&hide_title=true&hide_border=true&bg_color=191919&text_color=ffffff
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Save updated card
+        run: |
+          git add profile/top-langs.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update language statistics'
+          git push origin HEAD:main

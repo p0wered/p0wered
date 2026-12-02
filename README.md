@@ -1,5 +1,6 @@
-<h1 style="width: 100%; text-align: center; font-size: 56px; line-height: 30%; color: white; text-shadow: 0 0 25px rgba(253,253,253,0.32)">/p0wered</h1>
-<p style="width: 100%; text-align: center; line-height: 180%; font-size: 24px">Full-Stack Web/Mobile Developer</p>
+# /p0wered
+
+Full-Stack Web/Mobile Developer
 
 ### Languages
 
@@ -32,3 +33,5 @@
 [![Docker](https://img.shields.io/badge/Docker-191919?logo=docker&logoColor=2496ED)](#)
 [![Framer](https://img.shields.io/badge/Framer-191919?logo=framer&logoColor=05F)](#)
 [![Vite](https://img.shields.io/badge/Vite-191919?logo=vite&logoColor=646CFF)](#)
+
+![Статистика языков p0wered](profile/top-langs.svg)
