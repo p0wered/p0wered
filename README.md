@@ -1,6 +1,6 @@
 # /p0wered
 
-Full-Stack Web/Mobile Developer
+Frontend / Full-Stack Developer
 
 ### Languages
 
